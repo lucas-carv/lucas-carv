@@ -17,7 +17,7 @@
   <a href="https://git-scm.com/"> 
     <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <a>
-  <a href="https://www.mysql.com/"
+  <a href="https://www.mysql.com/">
     <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   </a>
   <a href="https://www.postgresql.org/">
