@@ -1,8 +1,7 @@
 <h1 align="center">👋 Olá, sou o Lucas</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Desenvolvedor+Backend+C%23+%2F+.NET;" alt="Typing SVG" />
- 
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2000&pause=4000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Desenvolvedor+Backend+C%23+%2F+.NET;" alt="Typing SVG" />
 </p>
 
 ---
@@ -19,9 +18,9 @@
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lucas-carv&theme=github_dark" />
- <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/wakatime?username=e53387b1-4d85-4239-8a31-1c3b20bc39e0&layout=compact&theme=github_dark&hide_border=true&langs_count=6&hide=markdown,text,other,ini,yaml,xml" alt="WakaTime" />
 </p>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/wakatime?username=e53387b1-4d85-4239-8a31-1c3b20bc39e0&layout=compact&theme=github_dark&hide=markdown,other,ini,yaml,xml&custom_title=Minhas%20linguagens%20na%20semana&v=2" alt="WakaTime" />
 </p>
 
 ---
