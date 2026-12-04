@@ -1,4 +1,4 @@
-<h1 align="center">👋 Olá, sou o Lucas </h1>
+<h1 align="center">👋 Olá, sou o Lucas</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2000&pause=4000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Desenvolvedor+Backend+C%23+%2F+.NET;" alt="Typing SVG" />
