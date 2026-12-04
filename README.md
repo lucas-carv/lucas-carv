@@ -19,6 +19,9 @@
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lucas-carv&theme=github_dark" />
 </p>
+
+---
+
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api/wakatime?username=e53387b1-4d85-4239-8a31-1c3b20bc39e0&layout=compact&theme=github_dark&hide=markdown,other,ini,yaml,xml&custom_title=Minhas%20linguagens%20na%20semana&v=2" alt="WakaTime" />
 </p>
