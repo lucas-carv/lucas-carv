@@ -14,6 +14,8 @@
   <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,mysql,postgres,rabbitmq,grafana&perline=7" />
 </p>
 
+---
+
 ### 📊 Linguagens mais usadas
 
 <p align="center">
